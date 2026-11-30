@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.lang-current-code').forEach(function (c) {
       c.textContent = lang.toUpperCase();
     });
-    try { localStorage.setItem('nextech-lang', lang); } catch (e) {}
+    try { sessionStorage.setItem('nextech-lang', lang); } catch (e) {}   // kept only for this visit
   }
 
   /* ---------- Language dropdown open / close ---------- */
@@ -118,9 +118,9 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  // A new visit always opens in English; a language chosen from the menu (KO / JA) is kept
+  // while the visitor moves between pages, and resets to English on the next visit.
   var saved = null;
-  try { saved = localStorage.getItem('nextech-lang'); } catch (e) {}
-  // Default language is English; a visitor's own choice (KO / EN / JA) is remembered
-  if (saved === 'en' || saved === 'ja') applyLang(saved);
-  else if (saved !== 'ko') applyLang('en');
+  try { saved = sessionStorage.getItem('nextech-lang'); localStorage.removeItem('nextech-lang'); } catch (e) {}
+  applyLang(saved === 'ko' || saved === 'ja' ? saved : 'en');
 });

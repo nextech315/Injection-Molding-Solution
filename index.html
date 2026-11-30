@@ -34,7 +34,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <link rel="stylesheet" href="css/nav-extra.css?v=2">
 </head>
 <body>
@@ -221,6 +221,29 @@
   </div>
 </section>
 
+<!-- BOOK -->
+<section id="book">
+  <div class="reveal centered">
+    <span class="section-tag">New Book</span>
+    <h2 class="section-title" data-i18n="book-title">NexTech AI의 방법론을 책으로 출간했습니다</h2>
+    <p class="section-sub" data-i18n="book-sub">아마존(Amazon)에서 판매 중인 Injection Molding AI Series의 첫 번째 책입니다.</p>
+  </div>
+  <div class="book-card reveal">
+    <a class="book-cover" href="https://www.amazon.com/dp/B0HT8S7VHF" target="_blank" rel="noopener">
+      <img src="images/book/vol1-cover.jpg" width="600" height="900" loading="lazy" alt="Quantitative Optimization of Injection Molding Defects Using Machine Learning, book cover" data-i18n-alt="book-cover-alt">
+    </a>
+    <div class="book-info">
+      <div class="book-series">INJECTION MOLDING AI SERIES &middot; 01</div>
+      <h3 class="book-name">Quantitative Optimization of Injection Molding Defects Using Machine Learning</h3>
+      <p class="book-subtitle">From Qualitative Know-How to Quantitative Systems</p>
+      <p class="book-meta" data-i18n="book-meta">김 웅 공학 박사 &middot; 페이퍼백 &middot; 138쪽 &middot; 영문</p>
+      <p class="book-desc" data-i18n="book-desc">현장의 시행착오와 경험 규칙을 숫자로 바꾸는 방법을 담았습니다. 평범한 시사출 기록으로 불량 예측 모델을 학습하고, 수치 최적화로 성형기에 바로 입력할 수 있는 조건을 찾습니다. 화장품 캡 사례에서 웰드라인 위험도를 77.4%에서 23.1%로 낮춘 과정을 실제 데이터로 보여 줍니다.</p>
+      <ul class="book-points" data-i18n="book-points"><li>10대 사출 불량의 물리</li><li>해석 가능한 불량 예측 모델</li><li>다목적 수치 최적화</li><li>실제 현장 사례</li></ul>
+      <div class="book-buy" data-i18n="book-buy"><a class="btn-primary" href="https://www.amazon.com/dp/B0HT8S7VHF" target="_blank" rel="noopener">Amazon에서 보기</a></div>
+    </div>
+  </div>
+</section>
+
 <!-- WHY (condensed) -->
 <section id="why" style="background:var(--surface)">
   <div class="reveal centered">
@@ -344,7 +367,14 @@ const PAGE_EN = {
   "cta-title": "Start Verification Right Now<br>With Your Field Data",
   "cta-sub": "We'll guide you through a deployment plan tailored to your process via a free demo and technical consultation.",
   "cta-btn1": "Request a Consultation",
-  "cta-btn2": "Explore the Solution"
+  "cta-btn2": "Explore the Solution",
+  "book-title": "The Method Behind NexTech AI, Now in Print",
+  "book-sub": "The first volume of the Injection Molding AI Series, available on Amazon.",
+  "book-cover-alt": "Book cover: Quantitative Optimization of Injection Molding Defects Using Machine Learning",
+  "book-meta": "Woong Kim, Ph.D. &middot; Paperback &middot; 138 pages &middot; English",
+  "book-desc": "This book turns shop-floor trial-and-error into numbers. Ordinary trial records train inspectable defect models, and numerical optimization finds settings you can type straight into the molding machine. A real cosmetic-cap case shows the weld line risk falling from 77.4% to 23.1%.",
+  "book-points": "<li>Physics of the top 10 molding defects</li><li>Interpretable defect models</li><li>Multi-objective numerical optimization</li><li>A real plant case study</li>",
+  "book-buy": "<a class=\"btn-primary\" href=\"https://www.amazon.com/dp/B0HT8S7VHF\" target=\"_blank\" rel=\"noopener\">View on Amazon</a>"
 };
 const PAGE_JA = {
   "page-title": "NexTech AI — 射出成形不良 統合AIソリューション",
@@ -406,10 +436,17 @@ const PAGE_JA = {
   "cta-title": "現場データで<br>今すぐ検証を始めましょう",
   "cta-sub": "無料デモと技術相談を通じて、お客様の工程に合わせた導入プランをご案内します。",
   "cta-btn1": "相談を申し込む",
-  "cta-btn2": "ソリューションを見る"
+  "cta-btn2": "ソリューションを見る",
+  "book-title": "NexTech AIの手法を書籍として出版しました",
+  "book-sub": "Amazonで販売中の「Injection Molding AI Series」第1巻です。",
+  "book-cover-alt": "書籍の表紙：Quantitative Optimization of Injection Molding Defects Using Machine Learning",
+  "book-meta": "Woong Kim, Ph.D.（工学博士） &middot; ペーパーバック &middot; 138ページ &middot; 英語",
+  "book-desc": "現場の試行錯誤と経験則を数値に置き換える方法をまとめました。普段の試し打ちの記録で不良予測モデルを学習し、数値最適化で成形機にそのまま入力できる条件を求めます。化粧品キャップの実例で、ウェルドラインのリスクを77.4%から23.1%に下げた過程を実データで示します。",
+  "book-points": "<li>10大成形不良の物理</li><li>解釈可能な不良予測モデル</li><li>多目的数値最適化</li><li>実際の現場事例</li>",
+  "book-buy": "<a class=\"btn-primary\" href=\"https://www.amazon.co.jp/dp/B0HT8S7VHF\" target=\"_blank\" rel=\"noopener\">Amazon.co.jpで見る</a><a class=\"btn-outline\" href=\"https://www.amazon.com/dp/B0HT8S7VHF\" target=\"_blank\" rel=\"noopener\">Amazon.com</a>"
 };
 </script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=4"></script>
 <script src="js/nav-extra.js?v=2"></script>
 </body>
 </html>

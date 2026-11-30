@@ -120,5 +120,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var saved = null;
   try { saved = localStorage.getItem('nextech-lang'); } catch (e) {}
+  // Default language is English; a visitor's own choice (KO / EN / JA) is remembered
   if (saved === 'en' || saved === 'ja') applyLang(saved);
+  else if (saved !== 'ko') applyLang('en');
 });

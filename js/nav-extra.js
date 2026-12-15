@@ -27,12 +27,7 @@
       ko: ['사출 지식 RAG AI', '쌓일수록 똑똑해지는 지식 기반 처방'],
       en: ['Injection Knowledge RAG AI', 'Prescriptions that get smarter as knowledge grows'],
       ja: ['射出成形ナレッジ RAG AI', '知識が蓄積されるほど賢くなる処方'],
-      tab: { ko: '지식 RAG', en: 'Knowledge RAG', ja: '知識 RAG' } },
-    { href: 'solution.html#im-solution', ids: ['im-solution'],
-      ko: ['IM-SOLUTION 통합 웹 플랫폼', 'MOD-01~08 사출 AI · Moldflow · 공정 통합 웹앱'],
-      en: ['IM-SOLUTION Web Platform', 'MOD-01~08 integrated injection AI & CAE web app'],
-      ja: ['IM-SOLUTION 統合Webプラットフォーム', 'MOD-01~08 射出成形AI・CAE統合Webアプリ'],
-      tab: { ko: 'IM-SOLUTION', en: 'IM-SOLUTION', ja: 'IM-SOLUTION' } }
+      tab: { ko: '지식 RAG', en: 'Knowledge RAG', ja: '知識 RAG' } }
   ];
   var ARIA = { ko: '솔루션 바로가기', en: 'Solution shortcuts', ja: 'ソリューションへ移動' };
 
